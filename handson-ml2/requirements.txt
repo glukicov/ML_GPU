@@ -17,7 +17,7 @@ scikit-learn==0.23.2
 xgboost==1.2.1
 
 # Optional: the transformers library is only using in chapter 16
-transformers==3.3.1
+transformers==5.10.1
 
 ##### TensorFlow-related packages
 
