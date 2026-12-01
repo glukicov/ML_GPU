@@ -89,7 +89,7 @@ urlextract==1.1.0
 ftfy==5.8
 
 # Optional: tqdm displays nice progress bars, ipywidgets for tqdm's notebook support
-tqdm==4.50.2
+tqdm==4.66.3
 ipywidgets==7.5.1
 
 
