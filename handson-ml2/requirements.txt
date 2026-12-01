@@ -71,7 +71,7 @@ pyglet==1.4.11
 joblib==0.14.1
 
 # Easy http requests
-requests==2.24.0
+requests==2.33.0
 
 # Nice utility to diff Jupyter Notebooks.
 nbdime==2.1.0
