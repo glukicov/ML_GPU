@@ -58,7 +58,7 @@ tf-agents==0.6.0
 ##### Image manipulation
 Pillow==9.3.0
 graphviz==0.14.2
-opencv-python==4.4.0.44
+opencv-python==4.8.1.78
 pyglet==1.4.11
 
 #pyvirtualdisplay # needed in chapter 16, if on a headless server
